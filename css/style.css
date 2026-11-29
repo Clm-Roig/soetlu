@@ -41,6 +41,11 @@ h6 {
     font-weight: 300;
 }
 
+h2 {
+    text-transform: uppercase;
+    margin-bottom: 32px;
+}
+
 h3 {
     font-weight: bold;
     text-transform: uppercase;
@@ -92,12 +97,6 @@ h3 {
     padding: 1.5rem 20%;
 }
 
-.tm-brand-group {
-    display: flex;
-    align-items: center;
-    gap: 1rem;
-}
-
 .tm-hero-header .tm-site-logo {
     width: 150px;
     height: 150px;
@@ -137,7 +136,7 @@ h3 {
         text-align: center;
     }
 
-    .tm-hero-header .tm-site-logo {
+    .tm-hero-header {
         width: 56px;
         height: 56px;
     }
@@ -146,11 +145,6 @@ h3 {
         gap: 0.9rem;
         justify-content: center;
     }
-}
-
-.tm-site-logo {
-    width: 200px;
-    border-radius: 50%;
 }
 
 .tm-site-title {
@@ -162,6 +156,85 @@ h3 {
 .tm-site-header {
     padding-top: 3rem;
     padding-bottom: 3rem;
+}
+
+.tm-brand-link {
+    text-decoration: none;
+}
+
+.tm-header-brand-text {
+    color: var(--text-white);
+    font-size: 1.5rem;
+    font-weight: 400;
+    letter-spacing: 0.08em;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.7);
+}
+
+.tm-hero-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.25rem;
+    text-align: center;
+    pointer-events: none;
+}
+
+.tm-hero-logo {
+    width: 30%;
+    max-width: 300px;
+    height: auto;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+}
+
+.tm-hero-services {
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 0.65rem 1rem;
+    color: var(--text-white);
+    font-size: 2rem;
+    font-weight: 400;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    text-shadow: 0 3px 14px rgba(0, 0, 0, 0.75);
+}
+
+.tm-hero-sep {
+    color: var(--primary-color);
+    font-size: 1.4rem;
+}
+
+@media (max-width: 767px) {
+    .tm-hero-wrapper {
+        min-height: 320px;
+    }
+
+    .tm-hero-img {
+        min-height: 320px;
+    }
+
+    .tm-hero-overlay {
+        padding-top: 4.5rem;
+        gap: 0.9rem;
+    }
+
+    .tm-hero-logo {
+        width: 105px;
+        height: 105px;
+    }
+
+    .tm-hero-services {
+        font-size: 1.2rem;
+        letter-spacing: 0.08em;
+    }
 }
 
 .tm-welcome-text {
@@ -243,11 +316,11 @@ hr {
 }
 
 .tm-section-mb {
-    margin-bottom: 85px;
+    margin-bottom: 32px;
 }
 
 .tm-section-mt {
-    margin-top: 85px;
+    margin-top: 32px;
 }
 
 .tm-contact-form {
@@ -318,10 +391,13 @@ textarea,
 }
 
 p {
-    line-height: 1.9;
+    line-height: 2;
 }
 
-
+#contact p, #contact a {
+    font-size: 1rem;
+    margin: 4px 0;
+}
 
 /* Footer */
 .tm-social-icons {

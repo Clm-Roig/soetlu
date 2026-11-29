@@ -33,25 +33,34 @@ http://www.templatemo.com/tm-517-timeless
                         class="img-fluid tm-img-fluid tm-hero-img">
 
                     <header class="tm-hero-header">
-                        <div class="tm-brand-group">
-                            <img src="img/logo.jpg" alt="Logo So&Lu" class="tm-site-logo">
-                            <h1 class="tm-site-title" style="display: none">So&amp;Lu</h1>
-                        </div>
+                        <a href="#" class="tm-brand-link" aria-label="Accueil So&Lu">
+                            <span class="tm-header-brand-text">So&amp;Lu</span>
+                        </a>
                         <nav class="tm-nav" aria-label="Navigation principale">
                             <a href="#presentation" class="tm-nav-link">Présentation</a>
-                            <a href="#prestations" class="tm-nav-link">Prestations</a>
-                            <a href="#marques" class="tm-nav-link">Marques</a>
+                            <a href="#a-propos" class="tm-nav-link">À propos</a>
                             <a href="#contact" class="tm-nav-link">Contact</a>
                         </nav>
                     </header>
+
+                    <div class="tm-hero-overlay">
+                        <img src="img/logo.jpg" alt="Logo So&Lu" class="tm-hero-logo">
+                        <h1 class="tm-hero-services" aria-label="Sonorisation, éclairage, vidéo">
+                            <span>Sonorisation</span>
+                            <span class="tm-hero-sep" aria-hidden="true">•</span>
+                            <span>Éclairage</span>
+                            <span class="tm-hero-sep" aria-hidden="true">•</span>
+                            <span>Vidéo</span>
+                        </h1>
+                    </div>
                 </div>
             </div>
         </div>
     </div>
     <div class="container tm-container-2">
-        <div class="row">
+        <div class="row tm-section-mt" id="presentation">
             <div class="col-lg-12">
-                <h2 class="tm-welcome-text">So&Lu - Donnez vie à vos spectacles</h2>
+                <h2>So&Lu - Donnez vie à vos spectacles</h2>
                 <p>
                     So&Lu est une entreprise spécialisée dans la fourniture d'équipements d'éclairage de
                     scène et de sonorisation pour vos événements. Nous mettons à votre disposition les dernières
@@ -142,26 +151,35 @@ http://www.templatemo.com/tm-517-timeless
         </div>
         <!--  row -->
         <hr>
-        <div class="row tm-section-mb tm-section-mt">
-            <div class="col-lg-4 col-md-4 col-sm-12 pr-lg-5 mb-md-0 mb-4">
-                <h3 class="mt-2 mb-3 tm-text-primary">Expertise</h3>
-                <p>Toujours à votre écoute, afin de créer ensemble un événement à votre image, dans le respect de votre
-                    budget avant tout, mais aussi des règles et normes qui régissent notre métier.</p>
+        <div class="tm-section-mb tm-section-mt">
+            <div class="row">
+                <div class="col">
+                    <h2>À Propos</h2>
+                </div>
             </div>
-            <div class="col-lg-4 col-md-4 col-sm-12 pr-lg-5 mb-md-0 mb-4">
-                <h3 class="mt-2 mb-3 tm-text-primary">Matériel de qualité</h3>
-                <p>Nous faisons le choix de privilégier les grandes marques européennes leaders du marché, qui
-                    garantissent fiabilité et efficacité.</p>
-            </div>
-            <div class="col-lg-4 col-md-4 col-sm-12">
-                <h3 class="mt-2 mb-3 tm-text-primary">Passion pour l'art</h3>
-                <p>Nous croyons que la technique doit servir le spectacle et transmettre l'âme, l'essence de l'artiste.
-                    Notre équipe est passionnée par l'art et s'engage à sublimer vos événements.</p>
+            <div class="row" id="a-propos">
+                <div class="col-lg-4 col-md-4 col-sm-12">
+                    <h3 class="mt-2 mb-3 tm-text-primary">Expertise</h3>
+                    <p>Toujours à votre écoute, afin de créer ensemble un événement à votre image, dans le respect de
+                        votre
+                        budget avant tout, mais aussi des règles et normes qui régissent notre métier.</p>
+                </div>
+                <div class="col-lg-4 col-md-4 col-sm-12">
+                    <h3 class="mt-2 mb-3 tm-text-primary">Matériel de qualité</h3>
+                    <p>Nous faisons le choix de privilégier les grandes marques européennes leaders du marché, qui
+                        garantissent fiabilité et efficacité.</p>
+                </div>
+                <div class="col-lg-4 col-md-4 col-sm-12">
+                    <h3 class="mt-2 mb-3 tm-text-primary">Passion pour l'art</h3>
+                    <p>Nous croyons que la technique doit servir le spectacle et transmettre l'âme, l'essence de
+                        l'artiste.
+                        Notre équipe est passionnée par l'art et s'engage à sublimer vos événements.</p>
+                </div>
             </div>
         </div>
         <hr>
 
-        <h3>Les marques que nous utilisons</h3>
+        <h2>Les marques que nous utilisons</h2>
         <ul>
             <li>dBTechnologies</li>
             <li>Soundcraft</li>
@@ -172,7 +190,7 @@ http://www.templatemo.com/tm-517-timeless
         <hr>
         <div class="row tm-section-mt">
             <div class="col-lg-6">
-                <h3 class="mb-4">Nous trouver</h3>
+                <h2 class="mb-4">Nous trouver</h2>
                 <!-- GOOGLE MAP -->
                 <div id="google-map" class="text-center mb-5">
                     <!-- How to change your own map point
@@ -187,25 +205,11 @@ http://www.templatemo.com/tm-517-timeless
                         allowfullscreen></iframe>
                 </div>
             </div>
-            <div class="col-lg-6 mb-5">
-                <h3 class="mb-4">Nous contacter</h3>
-                <form action="#contact" method="post" class="tm-contact-form">
-                    <div class="row">
-                        <div class="form-group col-xl-6">
-                            <input type="text" id="contact_name" name="contact_name" class="form-control"
-                                placeholder="Name..." required />
-                        </div>
-                        <div class="form-group col-xl-6">
-                            <input type="email" id="contact_email" name="contact_email" class="form-control"
-                                placeholder="Email..." required />
-                        </div>
-                    </div>
-                    <div class="form-group">
-                        <textarea id="contact_message" name="contact_message" class="form-control" rows="6"
-                            placeholder="Your Message..." required></textarea>
-                    </div>
-                    <button type="submit" class="btn  tm-btn-send">Send It</button>
-                </form>
+            <div class="col-lg-6 mb-5" id="contact">
+                <h2 class="mb-4">Nous contacter</h2>
+                <p>Tél. : 06 72 96 46 06</p>
+                <a href="mailto:contact@soetlu.fr">contact@soetlu.fr</a>
+                <p>SIRET : 98216712400014</p>
             </div>
         </div>
         <hr>
