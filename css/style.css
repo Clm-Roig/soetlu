@@ -6,9 +6,23 @@ http://www.templatemo.com/tm-517-timeless
 
 */
 
+:root {
+    --primary-color: #c99438; 
+    --secondary-color: #a64010; 
+    --bg-light: #faf6ef;
+    --bg-warm: #f2e8d8;
+    --text-main: #221d18;
+    --text-white: #eeeeee;
+    --text-muted: #574d42;
+}
+
 body {
-    background-color: #333333;
-    color: #FFFFFF;
+    background:
+        radial-gradient(circle at 10% 8%, color-mix(in srgb, var(--primary-color) 28%, transparent) 0%, transparent 42%),
+        radial-gradient(circle at 90% 18%, color-mix(in srgb, var(--secondary-color) 20%, transparent) 0%, transparent 45%),
+        radial-gradient(circle at 50% 88%, color-mix(in srgb, var(--primary-color) 18%, transparent) 0%, transparent 50%),
+        linear-gradient(180deg, var(--bg-light) 0%, var(--bg-warm) 100%);
+    color: var(--text-main);
     font-family: 'Open Sans', Helvetica, Arial, sans-serif;
     font-weight: 300;
     overflow-x: hidden;
@@ -31,6 +45,107 @@ h3 {
     font-weight: bold;
     text-transform: uppercase;
     font-size: 1.3rem;
+}
+
+.tm-hero-wrapper {
+    position: relative;
+    width: 100%;
+    min-height: 360px;
+    overflow: hidden;
+}
+
+.tm-hero-img {
+    width: 100%;
+    height: 100%;
+    min-height: 360px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Dégradé fondu en haut et en bas vers la couleur de fond */
+.tm-hero-wrapper::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to bottom,
+        rgba(65, 65, 65, 0.88) 0%,
+        rgba(65, 65, 65, 0.25) 45%,
+        rgba(65, 65, 65, 0.15) 65%,
+        rgba(65, 65, 65, 0.92) 100%
+    );
+    pointer-events: none;
+    z-index: 1;
+}
+
+.tm-hero-header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 2;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1.5rem 20%;
+}
+
+.tm-brand-group {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.tm-hero-header .tm-site-logo {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+}
+
+.tm-hero-header .tm-site-title {
+    color: var(--text-white);
+    font-size: 3rem;
+}
+
+.tm-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3rem;
+}
+
+.tm-nav-link {
+    color: var(--text-white);
+    text-transform: uppercase;
+    font-size: 1.2rem;
+    letter-spacing: 0.06em;
+    text-decoration: none;
+    transition: color 0.25s ease;
+}
+
+.tm-nav-link:hover,
+.tm-nav-link:focus {
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+@media (max-width: 767px) {
+    .tm-hero-header {
+        padding: 1rem 1.25rem;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .tm-hero-header .tm-site-logo {
+        width: 56px;
+        height: 56px;
+    }
+
+    .tm-nav {
+        gap: 0.9rem;
+        justify-content: center;
+    }
 }
 
 .tm-site-logo {
@@ -58,33 +173,27 @@ h3 {
     font-weight: 400;
 }
 
-.tm-text-light-gray {
-    color: #CDCDCD;
-}
-
-.tm-text-gray {
-    color: #CCCCCC;
-}
-
 .tm-text-white {
-    color: #FFFFFF;
+    color: var(--text-white);
 }
 
 a.tm-text-white:hover,
 a.tm-text-white:focus {
-    color: #FFFFFF;
+    color: var(--text-white);
 }
 
-.tm-text-yellow {
-    color: #c99438;
+.tm-text-primary {
+    color: var(--primary-color);
 }
 
 .tm-bg-dark {
     background-color: #262626;
+    color: var(--text-white);
 }
 
 .tm-bg-dark-light {
     background-color: #404040;
+    color: var(--text-white);
 }
 
 hr {
@@ -205,7 +314,7 @@ iframe {
 input,
 textarea,
 [contenteditable] {
-    caret-color: #FFFFFF;
+    caret-color: var(--text-white);
 }
 
 p {
@@ -230,14 +339,14 @@ p {
     width: 42px;
     height: 42px;
     background-color: rgba(255, 255, 255, 0.08);
-    color: #ffffff;
+    color: var(--text-main);
     border-radius: 50%;
     transition: all 0.3s ease;
 }
 
 .tm-social-icon:hover {
-    background-color: #a64010; 
-    color: #ffffff;
+    background-color: var(--secondary-color);
+    color: var(--text-white);
     transform: translateY(-3px);
 }
 
